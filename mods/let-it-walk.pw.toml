@@ -1,6 +1,7 @@
 name = "Let it Walk!"
 filename = "let_it_walk-0.1.5.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

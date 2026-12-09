@@ -1,6 +1,7 @@
 name = "Traveler's Lantern"
 filename = "travelers_lantern-0.2.22-1.21.1-neoforge.jar"
 side = "both"
+pin = true
 
 [download]
 hash-format = "sha1"

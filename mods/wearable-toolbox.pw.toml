@@ -1,13 +1,13 @@
 name = "Create: Wearable Toolbox"
-filename = "wearable_toolbox-0.1.10.jar"
+filename = "wearable_toolbox-0.1.11.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ab257c39afdc03a520ab00404ce562b4083e8aa1"
+hash = "588c8780ad118c08e288e015a5c580881c46e18e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9773440
+file-id = 10081747
 project-id = 1764993

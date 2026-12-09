@@ -1,6 +1,7 @@
 name = "Create: Hostile Skies"
 filename = "hostile_skies-0.2.6.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/78hqRjWm/versions/HaZ4GxKd/hostile_skies-0.2.6.jar"
