@@ -3361,6 +3361,11 @@ hash = "eb438b9d4a49c0cc65560cdc295bf927cabc6f34319375a0cfbf3aece662add8"
 metafile = true
 
 [[files]]
+file = "mods/show-the-lyrics.pw.toml"
+hash = "cc3ec77d9d45fbd9512db110e376138276cfe4f7bab3cbc1ceedcbaaa739fdc6"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
 metafile = true
