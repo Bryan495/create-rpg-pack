@@ -4,7 +4,7 @@ side = "client"
 
 [option]
 optional = true
-default = true
+default = false
 description = "Shows synced lyrics of the song playing on your computer (Spotify etc.) in the world or on your HUD. Sends the song name to a lyrics website."
 
 [download]
