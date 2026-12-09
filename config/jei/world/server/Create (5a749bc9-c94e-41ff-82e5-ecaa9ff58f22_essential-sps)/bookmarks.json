@@ -1,0 +1,8 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"create:andesite_casing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create_new_age:mechanical_crafting/reinforced_motor","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create_new_age:mechanical_crafting/advanced_motor_extension","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"},
+  {"recipe":"ars_nouveau:amulet_of_mana_regen","recipeType":"ars_nouveau:enchanting_apparatus","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:wheat_seeds"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

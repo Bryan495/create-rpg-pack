@@ -1,0 +1,7 @@
+[package_wormhole]
+	#Allow interdimensional package transport using Package Wormholes?
+	allow_interdimensional = true
+	#The number of packages that can be sent using one Ender Pearl. Set to 0 to disable requiring Ender Pearls.
+	# Default: 100
+	# Range: 0 ~ 1000000
+	charge_per_pearl = 100

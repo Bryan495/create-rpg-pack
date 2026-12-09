@@ -1,0 +1,38 @@
+#Server settings for ChatVote
+[server]
+	#Who can create polls: ADMINS (OP only), EVERYONE, or TRUSTED (players listed in trustedPlayers)
+	#Allowed Values: ADMINS, EVERYONE, TRUSTED
+	pollCreationPermission = "ADMINS"
+	#Who can delete polls: ADMINS, EVERYONE, or TRUSTED
+	#Allowed Values: ADMINS, EVERYONE, TRUSTED
+	pollDeletionPermission = "ADMINS"
+	#Space-separated list of trusted player names (case-sensitive)
+	trustedPlayers = ""
+	#Discord Webhook URL for sending polls. Leave empty to disable.
+	discordWebhookUrl = ""
+	#Embed color for active polls (decimal number, e.g. 65280 for green)
+	# Default: 65280
+	# Range: 0 ~ 16777215
+	discordEmbedColorActive = 65280
+	#Embed color for expired polls
+	# Default: 16711680
+	# Range: 0 ~ 16777215
+	discordEmbedColorExpired = 16711680
+	#Show progress bars in Discord
+	discordShowProgressBar = true
+	#Compact mode – less text, only votes and percentages
+	discordCompactMode = false
+	#String with emojis separated by space for options (e.g. '1️⃣ 2️⃣ 3️⃣ 4️⃣')
+	discordEmojiPrefix = "1️⃣ 2️⃣ 3️⃣ 4️⃣ 5️⃣ 6️⃣ 7️⃣ 8️⃣"
+	#Title prefix for poll messages in Discord
+	discordTitlePrefix = "📊"
+	#Language for Discord messages (en_us or ru_ru)
+	discordLanguage = "en_us"
+	#Enable automatic updating of Discord messages with time remaining
+	discordAutoUpdate = true
+	#Interval in seconds between Discord updates (for time remaining)
+	# Default: 60
+	# Range: 10 ~ 600
+	discordUpdateIntervalSeconds = 60
+	#Enable detailed Discord logging (HTTP requests, responses, errors)
+	discordLoggingEnabled = false

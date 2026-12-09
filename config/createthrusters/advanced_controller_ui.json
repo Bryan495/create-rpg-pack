@@ -1,0 +1,18 @@
+{
+  "leftSidebarCollapsed": false,
+  "rightSidebarCollapsed": false,
+  "optionsCollapsed": false,
+  "targetsCollapsed": false,
+  "variablesCollapsed": false,
+  "optionsHeight": 150,
+  "targetsHeight": 130,
+  "variablesHeight": 36,
+  "saveOnClose": false,
+  "gridSnapStep": 16,
+  "collapsedNodeIds": [
+    "de619970-1998-4029-aa06-5bb8c74683ae",
+    "d7a66a81-f5d4-4245-bf5f-537b28a0e6c8",
+    "470a1880-2fb2-46e0-876d-52a20b646738",
+    "96e679ac-db74-40ee-9b50-18584013362e"
+  ]
+}

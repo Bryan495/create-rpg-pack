@@ -1,0 +1,6 @@
+#Visual & Particle Effects
+[visuals]
+	#Enable custom screen ash storm shader during the Apostle boss fight.
+	enableAshStormShader = true
+	#Enable ambient aura particles on guns when Synergy Set Bonuses are active.
+	enableGunAuraParticles = true

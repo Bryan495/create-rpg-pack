@@ -1,0 +1,13 @@
+name = "Gunsmith's Gadgets 'n Gizmos"
+filename = "gunsmiths_gadgetsn_gizmos-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a8f532494320d9eb13d12c11852fd89016604a4d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9379794
+project-id = 1673217

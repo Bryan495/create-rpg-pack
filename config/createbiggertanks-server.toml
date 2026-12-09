@@ -1,0 +1,17 @@
+#Bigger Tanks settings
+[tanks]
+	#Maximum fluid tank width and length.
+	#Set this to 3 for Create's standard 3x3 limit.
+	#Tank height is set by Create's fluidTankMaxHeight option.
+	# Default: 50
+	# Range: 3 ~ 50
+	maxTankWidth = 50
+
+#Bigger Boilers settings
+[boilers]
+	#Maximum level for Create steam boilers.
+	#Set this to 18 for Create's standard limit.
+	#High values need a lot of heaters and engines and may hurt performance.
+	# Default: 100
+	# Range: 18 ~ 256
+	maxBoilerLevel = 100

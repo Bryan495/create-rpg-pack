@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Shield Generators | Create Big Cannons Compat |Force Field"
+filename = "shield_generators-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zBGVi9cG/versions/qimLsHIO/Shield%20Generators%201.4.0.jar"
+hash-format = "sha512"
+hash = "7f262450b3310c246e86c54dd4e08219e0e4a403abef5455d63737bcc0063e53d053cbd54dd0428a508a1ce0d51d0b7dfed8dfe01717c0b53f1a7d4c560e6587"
+
+[update]
+[update.modrinth]
+mod-id = "zBGVi9cG"
+version = "qimLsHIO"

@@ -1,0 +1,13 @@
+name = "Passive Skill Tree NeoForge"
+filename = "skilltree-1.21.1-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "06b3b248486e39dd5c006e5a456b9ec5cd77646d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8991286
+project-id = 1700303

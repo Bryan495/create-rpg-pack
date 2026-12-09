@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"create_dragons_plus:red_dye"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:red_dye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:ignitium_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"rocketnautics:jetpack","components":"{\"rocketnautics:jetpack_fuel\":{amount:8000,id:\"minecraft:lava\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:meat_shredder"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"shield_generators:shield_generator"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:amethyst_shard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:amethyst_cluster"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

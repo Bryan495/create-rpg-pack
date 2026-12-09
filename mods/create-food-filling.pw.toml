@@ -1,0 +1,13 @@
+name = "Create: Food Filling"
+filename = "Create-Food-Filling-1.21.1-1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R1u731qJ/versions/dhps7rlN/Create-Food-Filling-1.21.1-1.5.1.jar"
+hash-format = "sha512"
+hash = "33d613f7ca0673425148a920843ffa27ad7915219afdaee10f1b107ace6fb95dc631854f0914c7379b985774629bc45f58c15d01977aed10f4dbeabacf38a788"
+
+[update]
+[update.modrinth]
+mod-id = "R1u731qJ"
+version = "dhps7rlN"

@@ -1,0 +1,10 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/deployer","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"dndesires:crafting/handheld_drill","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:electron_tube"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"sophisticatedbackpacks:backpack","components":"{\"sophisticatedcore:number_of_inventory_slots\":27,\"sophisticatedcore:number_of_upgrade_slots\":1,\"sophisticatedcore:render_info_tag\":{upgradeItems:[{}]},\"sophisticatedcore:storage_uuid\":[I;10958004,1131170209,-1890064751,-1411908777]}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"irons_artifice:blackpowder_revolver","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"rubberworks:crafting/compressor","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create_mobile_packages:portable_stock_ticker","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

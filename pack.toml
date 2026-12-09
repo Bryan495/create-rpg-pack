@@ -1,0 +1,13 @@
+name = "Create RPG"
+author = "Bryan495"
+version = "1.13.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6c17619c871bb9e066f071cc32a928e6b6203a0c9bd3c4d9ac072ceedb827b98"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

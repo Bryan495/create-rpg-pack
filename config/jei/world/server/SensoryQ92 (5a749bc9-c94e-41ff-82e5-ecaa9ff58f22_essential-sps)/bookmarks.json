@@ -1,0 +1,8 @@
+[
+  {"version":2},
+  {"recipe":"irons_artifice:clockwork_rifle","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create_mobile_packages:portable_stock_ticker","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create_sa:copper_propeler_recipe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create_sa:portable_drill_recipe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"waystones:warp_stone","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"}
+]

@@ -1,0 +1,13 @@
+name = "Translator++"
+filename = "translatorpp-2.6.1+neoforge-1.21.0-4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bl9j6Jsi/versions/PNkyIQqg/translatorpp-2.6.1%2Bneoforge-1.21.0-4.jar"
+hash-format = "sha512"
+hash = "a0979feb3dd8dc8338293db80a3a5bda2a81cc60a4574ae0935d84f88d66dac006cdb567f0a83f781b37686ecc63271cdcac945e49668d2f03e92479e4fd7ffd"
+
+[update]
+[update.modrinth]
+mod-id = "Bl9j6Jsi"
+version = "PNkyIQqg"

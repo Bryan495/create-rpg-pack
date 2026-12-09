@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"createnuclear:raw_uranium_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:birch_stairs"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

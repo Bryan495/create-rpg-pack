@@ -1,0 +1,28 @@
+#Town Marksman Settings
+[town_marksman]
+	#Maximum number of Town Marksmen that can naturally spawn in a single village.
+	# Default: 5
+	# Range: > 0
+	maxMarksmanPerVillage = 5
+
+#Gunsmith Bench & Upgrades
+[gunsmith_bench]
+	#Maximum extra modifier slots that can be added via the Gunsmith Bench.
+	# Default: 3
+	# Range: > 1
+	maxExtraModifierSlots = 3
+
+#Item & Curios Balance
+[balance]
+	#HP damage dealt to the shooter per shot with Bloodbound Calamity (2.0 = 1 Heart).
+	# Default: 2.0
+	# Range: 0.0 ~ 2.147483647E9
+	bloodboundHpCost = 2.0
+	#Chance to recover ammo/casings when firing with Magnetic Pouch equipped (0.25 = 25%).
+	# Default: 0.25
+	# Range: 0.0 ~ 2.147483647E9
+	magneticPouchChance = 0.25
+	#Chance for free ammo / critical damage with Gambler's Ring (0.15 = 15%).
+	# Default: 0.15
+	# Range: 0.0 ~ 2.147483647E9
+	gamblersRingChance = 0.15

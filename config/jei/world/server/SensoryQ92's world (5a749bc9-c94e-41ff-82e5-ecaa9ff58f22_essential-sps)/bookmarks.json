@@ -1,0 +1,7 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"create:unprocessed_obsidian_sheet","components":"{\"create:sequenced_assembly\":{id:\"create:sequenced_assembly/sturdy_sheet\",progress:0.33333334f,step:1}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"create_new_age:shaped/basic_motor_extension","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:compacting/blaze_cake","recipeType":"create:packing","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:rotten_flesh"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,12 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"loconautics:yellow_conductors_hat"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"trading_floor:trading_depot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gunsmiths_gadgetsn_gizmos:rangefinder_monocle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gunsmiths_gadgetsn_gizmos:bloodbound_calamity_modifier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gunsmiths_gadgetsn_gizmos:ominous_clockwork_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gunsmiths_gadgetsn_gizmos:trial_of_greed_modifier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gunsmiths_gadgetsn_gizmos:clunker_rifle"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gunsmiths_gadgetsn_gizmos:heavy_bandolier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"gunsmiths_gadgetsn_gizmos:soul_cinder"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

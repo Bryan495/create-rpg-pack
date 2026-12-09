@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"supplementaries:wrench"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"rocketnautics:jetpack","components":"{\"rocketnautics:systems_active\":1b}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bookofdragons:fireproof_scalemail"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"bookofdragons:nightfury_scales"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

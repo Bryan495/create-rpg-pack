@@ -1,0 +1,24 @@
+#Client settings for ChatVote
+[client]
+	#If true, poll announcements will appear in chat
+	showPollInChat = true
+	#Sound to play when a poll is created (use Minecraft sound IDs, e.g., block.note_block.pling)
+	pollSound = "block.note_block.pling"
+	#If true, show the 'Voting' button in the pause menu
+	showPauseButton = true
+	#If true, full poll announcements are replaced with a compact link
+	compactPollMessages = false
+	#If true, show offline polls as links when joining the server
+	offlinePolls = true
+
+	[client.sorting]
+		#Sort mode: CREATION_DATE, ALPHABETICAL, END_TIME, AUTHOR, TYPE
+		#Allowed Values: CREATION_DATE, ALPHABETICAL, END_TIME, AUTHOR, TYPE
+		sortMode = "CREATION_DATE"
+		#If true, sort ascending; if false, descending
+		sortAscending = false
+		#Filter by poll type: ALL, OPTION_VOTE, PLAYER_VOTE
+		#Allowed Values: ALL, OPTION_VOTE, PLAYER_VOTE
+		filterType = "ALL"
+		#Filter by creator name (case-insensitive substring, empty = all)
+		filterAuthor = ""

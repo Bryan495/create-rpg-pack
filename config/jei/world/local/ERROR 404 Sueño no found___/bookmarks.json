@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"recipe":"rubberworks:crafting/compressor","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"rubberworks:crafting/sapper","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/appliances/copper_backtank","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]
