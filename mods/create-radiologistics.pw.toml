@@ -1,13 +1,13 @@
 name = "Create : radiologistics"
-filename = "CreateRadiologistics-1.1.4.jar"
+filename = "CreateRadiologistics-1.2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b6b4137c5594d0d9101bd8f099a9ceaad30ea59c"
+hash = "0cf9827a7e0c21b4b2976cfb9f3006666a5a276f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9265504
+file-id = 10598623
 project-id = 1556290

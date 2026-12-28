@@ -1,13 +1,13 @@
 name = "Create: Integrated Farming"
-filename = "create-integrated-farming-1.4.4.jar"
+filename = "create-integrated-farming-1.4.5b.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9k1pAsfR/versions/3WTN4xaW/create-integrated-farming-1.4.4.jar"
+url = "https://cdn.modrinth.com/data/9k1pAsfR/versions/BQ8Z8vDJ/create-integrated-farming-1.4.5b.jar"
 hash-format = "sha512"
-hash = "0c3dc2f79cb6f8f10c0b2eaf8dda384db4b22d775d7bdc8d9a18397dfa462f342e01e97972d3ba87de12771926f1f78709116da95d7321c94f321cd989a10546"
+hash = "6e71cbe8e5aec5a91cff7417786f32fc709b4db67330cf309f33d3c187f040ef30e9bc3440b52a23e356198623d21ea73e373e3264b548dd55bfd632b6830bee"
 
 [update]
 [update.modrinth]
 mod-id = "9k1pAsfR"
-version = "3WTN4xaW"
+version = "BQ8Z8vDJ"
