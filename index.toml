@@ -2846,6 +2846,11 @@ hash = "82525f54bc49912bb81c7b2884a3718408cfca3fb3150a35bd4ad2707e3e5e98"
 metafile = true
 
 [[files]]
+file = "mods/create-flight-control.pw.toml"
+hash = "eb189bb99bf89a6468090836a2323339d352f0b2e0a61944f6d23d072fe22ae7"
+metafile = true
+
+[[files]]
 file = "mods/create-food-filling.pw.toml"
 hash = "5045bf0106bb12589fb92b7678ba8d47ab8210726c4a02a32af196e355cd6ba5"
 metafile = true
@@ -3033,6 +3038,11 @@ metafile = true
 [[files]]
 file = "mods/createnuclear.pw.toml"
 hash = "446a3631f3fd84dfc49d79102149cc9ef42ae6bcdfd771ea6391b496db3649a2"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
 
 [[files]]
@@ -3293,6 +3303,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
+metafile = true
+
+[[files]]
+file = "mods/playerrevive.pw.toml"
+hash = "fda7bbe8fa433091960683217138d6a9511c6e5c459aad5fe86bbd58626a9c0d"
 metafile = true
 
 [[files]]
